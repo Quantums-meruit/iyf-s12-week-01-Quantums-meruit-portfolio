@@ -20,7 +20,7 @@ The objective of this ptoject was to make a personal but proffesional portfolio 
 
 ## How to Run
 1. Clone this repository
-2. Open your browser and open the lively deployed [link](portfolio)
+2. Open your browser and open the lively deployed [portfolio](https://quantums-meruit.github.io/iyf-s12-week-01-Quantums-meruit-portfolio/)
 
 ## Lessons Learned
 Upon working my project i have encountered hindrances such as `naming selectors`, `working with semantics`, `debugging`, `connecting multiple pages `and not to forget `applying styling ` using a CSS file.
@@ -30,8 +30,5 @@ Main challenge faced was applying shadows, as well using and choosing best color
 
 
 
-## Screenshots (optional)
-![Screenshot description](path/to/screenshot.png)
-
-## Live Demo (if deployed)
-[View Live Demo](https://your-deployed-url.com)
+## Live Demo 
+[View Live Demo](https://quantums-meruit.github.io/iyf-s12-week-01-Quantums-meruit-portfolio/)
